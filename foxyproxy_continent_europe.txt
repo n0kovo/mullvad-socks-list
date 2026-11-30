@@ -45,7 +45,6 @@ socks5://10.124.0.53:1080?title=de-fra-wg-socks5-001&cc=DE&city=Frankfurt&active
 socks5://10.124.0.54:1080?title=de-fra-wg-socks5-002&cc=DE&city=Frankfurt&active=true&proxyDNS=true
 socks5://10.124.1.23:1080?title=de-fra-wg-socks5-003&cc=DE&city=Frankfurt&active=true&proxyDNS=true
 socks5://10.124.1.26:1080?title=de-fra-wg-socks5-004&cc=DE&city=Frankfurt&active=true&proxyDNS=true
-socks5://10.124.0.240:1080?title=de-fra-wg-socks5-005&cc=DE&city=Frankfurt&active=true&proxyDNS=true
 socks5://10.124.1.238:1080?title=de-fra-wg-socks5-101&cc=DE&city=Frankfurt&active=true&proxyDNS=true
 socks5://10.124.1.241:1080?title=de-fra-wg-socks5-103&cc=DE&city=Frankfurt&active=true&proxyDNS=true
 socks5://10.124.1.242:1080?title=de-fra-wg-socks5-104&cc=DE&city=Frankfurt&active=true&proxyDNS=true
