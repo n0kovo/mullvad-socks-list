@@ -8,7 +8,6 @@ socks5://10.124.1.185:1080?title=se-got-wg-socks5-101&cc=SE&city=Gothenburg&acti
 socks5://10.124.0.2:1080?title=se-mma-wg-socks5-001&cc=SE&city=Malm%C3%B6&active=true&proxyDNS=true
 socks5://10.124.0.183:1080?title=se-mma-wg-socks5-002&cc=SE&city=Malm%C3%B6&active=true&proxyDNS=true
 socks5://10.124.0.28:1080?title=se-mma-wg-socks5-004&cc=SE&city=Malm%C3%B6&active=true&proxyDNS=true
-socks5://10.124.0.185:1080?title=se-mma-wg-socks5-005&cc=SE&city=Malm%C3%B6&active=true&proxyDNS=true
 socks5://10.124.0.18:1080?title=se-mma-wg-socks5-011&cc=SE&city=Malm%C3%B6&active=true&proxyDNS=true
 socks5://10.124.0.38:1080?title=se-mma-wg-socks5-012&cc=SE&city=Malm%C3%B6&active=true&proxyDNS=true
 socks5://10.124.0.190:1080?title=se-mma-wg-socks5-102&cc=SE&city=Malm%C3%B6&active=true&proxyDNS=true
