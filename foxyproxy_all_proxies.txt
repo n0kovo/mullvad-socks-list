@@ -330,9 +330,6 @@ socks5://10.124.2.76:1080?title=us-chi-wg-socks5-313&cc=US&city=Chicago%2C+IL&ac
 socks5://10.124.2.77:1080?title=us-chi-wg-socks5-314&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.2.78:1080?title=us-chi-wg-socks5-315&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.2.79:1080?title=us-chi-wg-socks5-316&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
-socks5://10.124.0.27:1080?title=us-dal-wg-socks5-001&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
-socks5://10.124.0.43:1080?title=us-dal-wg-socks5-002&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
-socks5://10.124.0.44:1080?title=us-dal-wg-socks5-003&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
 socks5://10.124.1.226:1080?title=us-dal-wg-socks5-401&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
 socks5://10.124.1.225:1080?title=us-dal-wg-socks5-402&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
 socks5://10.124.1.224:1080?title=us-dal-wg-socks5-403&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
@@ -426,6 +423,9 @@ socks5://10.124.0.242:1080?title=us-nyc-wg-socks5-805&cc=US&city=New+York%2C+NY&
 socks5://10.124.1.29:1080?title=us-nyc-wg-socks5-806&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.1.165:1080?title=us-nyc-wg-socks5-807&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.1.166:1080?title=us-nyc-wg-socks5-808&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
+socks5://10.124.0.1:1080?title=us-pdx-wg-socks5-001&cc=US&city=Portland%2C+OR&active=true&proxyDNS=true
+socks5://10.124.0.230:1080?title=us-pdx-wg-socks5-002&cc=US&city=Portland%2C+OR&active=true&proxyDNS=true
+socks5://10.124.0.238:1080?title=us-pdx-wg-socks5-003&cc=US&city=Portland%2C+OR&active=true&proxyDNS=true
 socks5://10.124.1.146:1080?title=us-phx-wg-socks5-201&cc=US&city=Phoenix%2C+AZ&active=true&proxyDNS=true
 socks5://10.124.1.147:1080?title=us-phx-wg-socks5-202&cc=US&city=Phoenix%2C+AZ&active=true&proxyDNS=true
 socks5://10.124.1.148:1080?title=us-phx-wg-socks5-203&cc=US&city=Phoenix%2C+AZ&active=true&proxyDNS=true
@@ -486,7 +486,7 @@ socks5://10.124.1.144:1080?title=us-slc-wg-socks5-307&cc=US&city=Salt+Lake+City%
 socks5://10.124.1.145:1080?title=us-slc-wg-socks5-308&cc=US&city=Salt+Lake+City%2C+UT&active=true&proxyDNS=true
 socks5://10.124.0.250:1080?title=us-txc-wg-socks5-001&cc=US&city=McAllen%2C+TX&active=true&proxyDNS=true
 socks5://10.124.0.251:1080?title=us-txc-wg-socks5-002&cc=US&city=McAllen%2C+TX&active=true&proxyDNS=true
-socks5://;; communications error to 8.8.8.8#53: timed out:1080?title=us-was-wg-socks5-001&cc=US&city=Washington+DC&active=true&proxyDNS=true
+socks5://10.124.1.108:1080?title=us-was-wg-socks5-001&cc=US&city=Washington+DC&active=true&proxyDNS=true
 socks5://10.124.1.109:1080?title=us-was-wg-socks5-002&cc=US&city=Washington+DC&active=true&proxyDNS=true
 socks5://10.124.2.59:1080?title=za-jnb-wg-socks5-001&cc=ZA&city=Johannesburg&active=true&proxyDNS=true
 socks5://10.124.2.60:1080?title=za-jnb-wg-socks5-002&cc=ZA&city=Johannesburg&active=true&proxyDNS=true
