@@ -65,6 +65,8 @@ socks5://10.124.2.76:1080?title=us-chi-wg-socks5-313&cc=US&city=Chicago%2C+IL&ac
 socks5://10.124.2.77:1080?title=us-chi-wg-socks5-314&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.2.78:1080?title=us-chi-wg-socks5-315&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.2.79:1080?title=us-chi-wg-socks5-316&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
+socks5://10.124.0.142:1080?title=us-dal-wg-socks5-001&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
+socks5://10.124.0.200:1080?title=us-dal-wg-socks5-003&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
 socks5://10.124.1.226:1080?title=us-dal-wg-socks5-401&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
 socks5://10.124.1.225:1080?title=us-dal-wg-socks5-402&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
 socks5://10.124.1.224:1080?title=us-dal-wg-socks5-403&cc=US&city=Dallas%2C+TX&active=true&proxyDNS=true
