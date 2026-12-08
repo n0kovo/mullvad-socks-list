@@ -127,6 +127,9 @@ socks5://10.124.0.242:1080?title=us-nyc-wg-socks5-805&cc=US&city=New+York%2C+NY&
 socks5://10.124.1.29:1080?title=us-nyc-wg-socks5-806&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.1.165:1080?title=us-nyc-wg-socks5-807&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.1.166:1080?title=us-nyc-wg-socks5-808&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
+socks5://10.124.0.27:1080?title=us-okc-wg-socks5-001&cc=US&city=Oklahoma+City%2C+OK&active=true&proxyDNS=true
+socks5://10.124.0.43:1080?title=us-okc-wg-socks5-002&cc=US&city=Oklahoma+City%2C+OK&active=true&proxyDNS=true
+socks5://10.124.0.44:1080?title=us-okc-wg-socks5-003&cc=US&city=Oklahoma+City%2C+OK&active=true&proxyDNS=true
 socks5://10.124.0.1:1080?title=us-pdx-wg-socks5-001&cc=US&city=Portland%2C+OR&active=true&proxyDNS=true
 socks5://10.124.0.230:1080?title=us-pdx-wg-socks5-002&cc=US&city=Portland%2C+OR&active=true&proxyDNS=true
 socks5://10.124.0.238:1080?title=us-pdx-wg-socks5-003&cc=US&city=Portland%2C+OR&active=true&proxyDNS=true
