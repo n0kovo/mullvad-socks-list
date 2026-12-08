@@ -1,3 +1,6 @@
+socks5://10.124.1.30:1080?title=pl-waw-wg-socks5-001&cc=PL&city=Warsaw&active=true&proxyDNS=true
+socks5://10.124.1.31:1080?title=pl-waw-wg-socks5-002&cc=PL&city=Warsaw&active=true&proxyDNS=true
+socks5://10.124.1.32:1080?title=pl-waw-wg-socks5-003&cc=PL&city=Warsaw&active=true&proxyDNS=true
 socks5://10.124.1.219:1080?title=pl-waw-wg-socks5-101&cc=PL&city=Warsaw&active=true&proxyDNS=true
 socks5://10.124.1.220:1080?title=pl-waw-wg-socks5-102&cc=PL&city=Warsaw&active=true&proxyDNS=true
 socks5://10.124.1.221:1080?title=pl-waw-wg-socks5-103&cc=PL&city=Warsaw&active=true&proxyDNS=true
