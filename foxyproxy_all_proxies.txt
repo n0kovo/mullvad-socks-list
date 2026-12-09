@@ -297,6 +297,8 @@ socks5://10.124.1.246:1080?title=sg-sin-wg-socks5-003&cc=SG&city=Singapore&activ
 socks5://10.124.1.51:1080?title=sg-sin-wg-socks5-101&cc=SG&city=Singapore&active=true&proxyDNS=true
 socks5://10.124.1.52:1080?title=sg-sin-wg-socks5-102&cc=SG&city=Singapore&active=true&proxyDNS=true
 socks5://10.124.1.54:1080?title=sg-sin-wg-socks5-103&cc=SG&city=Singapore&active=true&proxyDNS=true
+socks5://10.124.0.248:1080?title=si-lju-wg-socks5-001&cc=SI&city=Ljubljana&active=true&proxyDNS=true
+socks5://10.124.0.249:1080?title=si-lju-wg-socks5-002&cc=SI&city=Ljubljana&active=true&proxyDNS=true
 socks5://10.124.2.3:1080?title=sk-bts-wg-socks5-001&cc=SK&city=Bratislava&active=true&proxyDNS=true
 socks5://10.124.2.4:1080?title=sk-bts-wg-socks5-002&cc=SK&city=Bratislava&active=true&proxyDNS=true
 socks5://10.124.1.4:1080?title=th-bkk-wg-socks5-001&cc=TH&city=Bangkok&active=true&proxyDNS=true

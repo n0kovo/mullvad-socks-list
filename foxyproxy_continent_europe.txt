@@ -200,6 +200,8 @@ socks5://10.124.0.115:1080?title=se-sto-wg-socks5-206&cc=SE&city=Stockholm&activ
 socks5://10.124.0.128:1080?title=se-sto-wg-socks5-207&cc=SE&city=Stockholm&active=true&proxyDNS=true
 socks5://10.124.0.129:1080?title=se-sto-wg-socks5-208&cc=SE&city=Stockholm&active=true&proxyDNS=true
 socks5://10.124.0.130:1080?title=se-sto-wg-socks5-209&cc=SE&city=Stockholm&active=true&proxyDNS=true
+socks5://10.124.0.248:1080?title=si-lju-wg-socks5-001&cc=SI&city=Ljubljana&active=true&proxyDNS=true
+socks5://10.124.0.249:1080?title=si-lju-wg-socks5-002&cc=SI&city=Ljubljana&active=true&proxyDNS=true
 socks5://10.124.2.3:1080?title=sk-bts-wg-socks5-001&cc=SK&city=Bratislava&active=true&proxyDNS=true
 socks5://10.124.2.4:1080?title=sk-bts-wg-socks5-002&cc=SK&city=Bratislava&active=true&proxyDNS=true
 socks5://10.124.0.25:1080?title=ua-iev-wg-socks5-001&cc=UA&city=Kyiv&active=true&proxyDNS=true
