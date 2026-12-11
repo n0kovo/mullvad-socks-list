@@ -119,6 +119,7 @@ socks5://10.124.0.30:1080?title=dk-cph-wg-socks5-402&cc=DK&city=Copenhagen&activ
 socks5://10.124.1.249:1080?title=ee-tll-wg-socks5-101&cc=EE&city=Tallinn&active=true&proxyDNS=true
 socks5://10.124.2.6:1080?title=ee-tll-wg-socks5-102&cc=EE&city=Tallinn&active=true&proxyDNS=true
 socks5://10.124.2.7:1080?title=ee-tll-wg-socks5-103&cc=EE&city=Tallinn&active=true&proxyDNS=true
+socks5://10.124.0.252:1080?title=es-bcn-wg-socks5-001&cc=ES&city=Barcelona&active=true&proxyDNS=true
 socks5://10.124.0.33:1080?title=es-bcn-wg-socks5-101&cc=ES&city=Barcelona&active=true&proxyDNS=true
 socks5://10.124.0.73:1080?title=es-bcn-wg-socks5-102&cc=ES&city=Barcelona&active=true&proxyDNS=true
 socks5://10.124.0.123:1080?title=es-bcn-wg-socks5-103&cc=ES&city=Barcelona&active=true&proxyDNS=true
@@ -151,6 +152,7 @@ socks5://10.124.0.224:1080?title=fr-par-wg-socks5-102&cc=FR&city=Paris&active=tr
 socks5://10.124.1.11:1080?title=fr-par-wg-socks5-103&cc=FR&city=Paris&active=true&proxyDNS=true
 socks5://10.124.1.78:1080?title=fr-par-wg-socks5-301&cc=FR&city=Paris&active=true&proxyDNS=true
 socks5://10.124.1.79:1080?title=fr-par-wg-socks5-302&cc=FR&city=Paris&active=true&proxyDNS=true
+socks5://10.124.0.246:1080?title=gb-glw-wg-socks5-001&cc=GB&city=Glasgow&active=true&proxyDNS=true
 socks5://10.124.0.247:1080?title=gb-glw-wg-socks5-002&cc=GB&city=Glasgow&active=true&proxyDNS=true
 socks5://10.124.0.59:1080?title=gb-lon-wg-socks5-001&cc=GB&city=London&active=true&proxyDNS=true
 socks5://10.124.0.60:1080?title=gb-lon-wg-socks5-002&cc=GB&city=London&active=true&proxyDNS=true
@@ -208,7 +210,7 @@ socks5://10.124.0.201:1080?title=jp-tyo-wg-socks5-101&cc=JP&city=Tokyo&active=tr
 socks5://10.124.0.229:1080?title=jp-tyo-wg-socks5-102&cc=JP&city=Tokyo&active=true&proxyDNS=true
 socks5://10.124.1.118:1080?title=jp-tyo-wg-socks5-201&cc=JP&city=Tokyo&active=true&proxyDNS=true
 socks5://10.124.1.119:1080?title=jp-tyo-wg-socks5-202&cc=JP&city=Tokyo&active=true&proxyDNS=true
-socks5://10.124.1.120:1080?title=jp-tyo-wg-socks5-203&cc=JP&city=Tokyo&active=true&proxyDNS=true
+socks5://;; communications error to 8.8.8.8#53: timed out:1080?title=jp-tyo-wg-socks5-203&cc=JP&city=Tokyo&active=true&proxyDNS=true
 socks5://10.124.0.154:1080?title=mx-qro-wg-socks5-001&cc=MX&city=Queretaro&active=true&proxyDNS=true
 socks5://10.124.0.204:1080?title=mx-qro-wg-socks5-002&cc=MX&city=Queretaro&active=true&proxyDNS=true
 socks5://10.124.0.205:1080?title=mx-qro-wg-socks5-003&cc=MX&city=Queretaro&active=true&proxyDNS=true
@@ -255,6 +257,8 @@ socks5://10.124.2.45:1080?title=pl-waw-wg-socks5-201&cc=PL&city=Warsaw&active=tr
 socks5://10.124.2.46:1080?title=pl-waw-wg-socks5-202&cc=PL&city=Warsaw&active=true&proxyDNS=true
 socks5://10.124.0.198:1080?title=pt-lis-wg-socks5-201&cc=PT&city=Lisbon&active=true&proxyDNS=true
 socks5://10.124.0.199:1080?title=pt-lis-wg-socks5-202&cc=PT&city=Lisbon&active=true&proxyDNS=true
+socks5://10.124.1.75:1080?title=pt-lis-wg-socks5-301&cc=PT&city=Lisbon&active=true&proxyDNS=true
+socks5://10.124.1.76:1080?title=pt-lis-wg-socks5-302&cc=PT&city=Lisbon&active=true&proxyDNS=true
 socks5://10.124.1.25:1080?title=ro-buh-wg-socks5-011&cc=RO&city=Bucharest&active=true&proxyDNS=true
 socks5://10.124.1.27:1080?title=ro-buh-wg-socks5-012&cc=RO&city=Bucharest&active=true&proxyDNS=true
 socks5://10.124.2.9:1080?title=ro-buh-wg-socks5-013&cc=RO&city=Bucharest&active=true&proxyDNS=true

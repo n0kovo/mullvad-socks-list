@@ -1,3 +1,4 @@
+socks5://10.124.0.252:1080?title=es-bcn-wg-socks5-001&cc=ES&city=Barcelona&active=true&proxyDNS=true
 socks5://10.124.0.33:1080?title=es-bcn-wg-socks5-101&cc=ES&city=Barcelona&active=true&proxyDNS=true
 socks5://10.124.0.73:1080?title=es-bcn-wg-socks5-102&cc=ES&city=Barcelona&active=true&proxyDNS=true
 socks5://10.124.0.123:1080?title=es-bcn-wg-socks5-103&cc=ES&city=Barcelona&active=true&proxyDNS=true
