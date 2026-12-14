@@ -205,7 +205,7 @@ socks5://10.124.1.68:1080?title=it-pmo-wg-socks5-002&cc=IT&city=Palermo&active=t
 socks5://10.124.0.56:1080?title=jp-osa-wg-socks5-101&cc=JP&city=Osaka&active=true&proxyDNS=true
 socks5://10.124.0.136:1080?title=jp-osa-wg-socks5-102&cc=JP&city=Osaka&active=true&proxyDNS=true
 socks5://10.124.0.237:1080?title=jp-osa-wg-socks5-103&cc=JP&city=Osaka&active=true&proxyDNS=true
-socks5://10.124.1.218:1080?title=jp-tyo-wg-socks5-001&cc=JP&city=Tokyo&active=true&proxyDNS=true
+socks5://10.124.1.217:1080?title=jp-tyo-wg-socks5-002&cc=JP&city=Tokyo&active=true&proxyDNS=true
 socks5://10.124.0.201:1080?title=jp-tyo-wg-socks5-101&cc=JP&city=Tokyo&active=true&proxyDNS=true
 socks5://10.124.0.229:1080?title=jp-tyo-wg-socks5-102&cc=JP&city=Tokyo&active=true&proxyDNS=true
 socks5://10.124.1.118:1080?title=jp-tyo-wg-socks5-201&cc=JP&city=Tokyo&active=true&proxyDNS=true
@@ -292,7 +292,6 @@ socks5://10.124.0.52:1080?title=se-sto-wg-socks5-202&cc=SE&city=Stockholm&active
 socks5://10.124.0.57:1080?title=se-sto-wg-socks5-203&cc=SE&city=Stockholm&active=true&proxyDNS=true
 socks5://10.124.0.58:1080?title=se-sto-wg-socks5-204&cc=SE&city=Stockholm&active=true&proxyDNS=true
 socks5://10.124.0.79:1080?title=se-sto-wg-socks5-205&cc=SE&city=Stockholm&active=true&proxyDNS=true
-socks5://10.124.0.115:1080?title=se-sto-wg-socks5-206&cc=SE&city=Stockholm&active=true&proxyDNS=true
 socks5://10.124.0.128:1080?title=se-sto-wg-socks5-207&cc=SE&city=Stockholm&active=true&proxyDNS=true
 socks5://10.124.0.129:1080?title=se-sto-wg-socks5-208&cc=SE&city=Stockholm&active=true&proxyDNS=true
 socks5://10.124.0.130:1080?title=se-sto-wg-socks5-209&cc=SE&city=Stockholm&active=true&proxyDNS=true
