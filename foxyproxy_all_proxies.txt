@@ -43,6 +43,7 @@ socks5://10.124.2.31:1080?title=br-sao-wg-socks5-201&cc=BR&city=Sao+Paulo&active
 socks5://10.124.2.32:1080?title=br-sao-wg-socks5-202&cc=BR&city=Sao+Paulo&active=true&proxyDNS=true
 socks5://10.124.1.212:1080?title=br-sao-wg-socks5-301&cc=BR&city=Sao+Paulo&active=true&proxyDNS=true
 socks5://10.124.2.2:1080?title=br-sao-wg-socks5-302&cc=BR&city=Sao+Paulo&active=true&proxyDNS=true
+socks5://10.124.2.52:1080?title=br-sao-wg-socks5-304&cc=BR&city=Sao+Paulo&active=true&proxyDNS=true
 socks5://10.124.0.231:1080?title=ca-mtr-wg-socks5-001&cc=CA&city=Montreal&active=true&proxyDNS=true
 socks5://10.124.0.232:1080?title=ca-mtr-wg-socks5-002&cc=CA&city=Montreal&active=true&proxyDNS=true
 socks5://10.124.0.233:1080?title=ca-mtr-wg-socks5-003&cc=CA&city=Montreal&active=true&proxyDNS=true
@@ -326,6 +327,8 @@ socks5://10.124.1.134:1080?title=us-atl-wg-socks5-405&cc=US&city=Atlanta%2C+GA&a
 socks5://10.124.1.135:1080?title=us-atl-wg-socks5-406&cc=US&city=Atlanta%2C+GA&active=true&proxyDNS=true
 socks5://10.124.1.136:1080?title=us-atl-wg-socks5-407&cc=US&city=Atlanta%2C+GA&active=true&proxyDNS=true
 socks5://10.124.1.137:1080?title=us-atl-wg-socks5-408&cc=US&city=Atlanta%2C+GA&active=true&proxyDNS=true
+socks5://10.124.0.85:1080?title=us-bos-wg-socks5-001&cc=US&city=Boston%2C+MA&active=true&proxyDNS=true
+socks5://10.124.0.126:1080?title=us-bos-wg-socks5-002&cc=US&city=Boston%2C+MA&active=true&proxyDNS=true
 socks5://10.124.0.127:1080?title=us-bos-wg-socks5-101&cc=US&city=Boston%2C+MA&active=true&proxyDNS=true
 socks5://10.124.0.197:1080?title=us-bos-wg-socks5-102&cc=US&city=Boston%2C+MA&active=true&proxyDNS=true
 socks5://10.124.0.80:1080?title=us-chi-wg-socks5-101&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
@@ -515,6 +518,8 @@ socks5://10.124.1.144:1080?title=us-slc-wg-socks5-307&cc=US&city=Salt+Lake+City%
 socks5://10.124.1.145:1080?title=us-slc-wg-socks5-308&cc=US&city=Salt+Lake+City%2C+UT&active=true&proxyDNS=true
 socks5://10.124.0.250:1080?title=us-txc-wg-socks5-001&cc=US&city=McAllen%2C+TX&active=true&proxyDNS=true
 socks5://10.124.0.251:1080?title=us-txc-wg-socks5-002&cc=US&city=McAllen%2C+TX&active=true&proxyDNS=true
+socks5://10.124.0.29:1080?title=us-uyk-wg-socks5-201&cc=US&city=Secaucus%2C+NJ&active=true&proxyDNS=true
+socks5://10.124.0.169:1080?title=us-uyk-wg-socks5-202&cc=US&city=Secaucus%2C+NJ&active=true&proxyDNS=true
 socks5://10.124.1.108:1080?title=us-was-wg-socks5-001&cc=US&city=Washington+DC&active=true&proxyDNS=true
 socks5://10.124.1.109:1080?title=us-was-wg-socks5-002&cc=US&city=Washington+DC&active=true&proxyDNS=true
 socks5://10.124.2.59:1080?title=za-jnb-wg-socks5-001&cc=ZA&city=Johannesburg&active=true&proxyDNS=true
