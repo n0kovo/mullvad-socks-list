@@ -56,6 +56,8 @@ socks5://10.124.0.151:1080?title=us-den-wg-socks5-205&cc=US&city=Denver%2C+CO&ac
 socks5://10.124.1.36:1080?title=us-den-wg-socks5-206&cc=US&city=Denver%2C+CO&active=true&proxyDNS=true
 socks5://10.124.1.37:1080?title=us-den-wg-socks5-207&cc=US&city=Denver%2C+CO&active=true&proxyDNS=true
 socks5://10.124.1.38:1080?title=us-den-wg-socks5-208&cc=US&city=Denver%2C+CO&active=true&proxyDNS=true
+socks5://10.124.0.16:1080?title=us-det-wg-socks5-001&cc=US&city=Detroit%2C+MI&active=true&proxyDNS=true
+socks5://10.124.0.23:1080?title=us-det-wg-socks5-002&cc=US&city=Detroit%2C+MI&active=true&proxyDNS=true
 socks5://10.124.1.205:1080?title=us-hou-wg-socks5-001&cc=US&city=Houston%2C+TX&active=true&proxyDNS=true
 socks5://10.124.1.193:1080?title=us-hou-wg-socks5-002&cc=US&city=Houston%2C+TX&active=true&proxyDNS=true
 socks5://10.124.1.194:1080?title=us-hou-wg-socks5-003&cc=US&city=Houston%2C+TX&active=true&proxyDNS=true
@@ -170,6 +172,8 @@ socks5://10.124.1.104:1080?title=us-sea-wg-socks5-405&cc=US&city=Seattle%2C+WA&a
 socks5://10.124.1.105:1080?title=us-sea-wg-socks5-406&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
 socks5://10.124.1.106:1080?title=us-sea-wg-socks5-407&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
 socks5://10.124.1.107:1080?title=us-sea-wg-socks5-408&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
+socks5://10.124.1.14:1080?title=us-sfo-wg-socks5-001&cc=US&city=San+Francisco%2C+CA&active=true&proxyDNS=true
+socks5://10.124.1.15:1080?title=us-sfo-wg-socks5-002&cc=US&city=San+Francisco%2C+CA&active=true&proxyDNS=true
 socks5://10.124.0.107:1080?title=us-sjc-wg-socks5-001&cc=US&city=San+Jose%2C+CA&active=true&proxyDNS=true
 socks5://10.124.0.160:1080?title=us-sjc-wg-socks5-002&cc=US&city=San+Jose%2C+CA&active=true&proxyDNS=true
 socks5://10.124.0.161:1080?title=us-sjc-wg-socks5-003&cc=US&city=San+Jose%2C+CA&active=true&proxyDNS=true
