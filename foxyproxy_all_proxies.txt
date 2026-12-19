@@ -338,10 +338,10 @@ socks5://10.124.0.197:1080?title=us-bos-wg-socks5-102&cc=US&city=Boston%2C+MA&ac
 socks5://10.124.0.80:1080?title=us-chi-wg-socks5-101&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.0.91:1080?title=us-chi-wg-socks5-102&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.0.92:1080?title=us-chi-wg-socks5-103&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
-socks5://10.124.1.201:1080?title=us-chi-wg-socks5-201&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
+socks5://;; communications error to 208.67.220.220#53: timed out:1080?title=us-chi-wg-socks5-201&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.1.202:1080?title=us-chi-wg-socks5-202&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.1.203:1080?title=us-chi-wg-socks5-203&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
-socks5://10.124.1.87:1080?title=us-chi-wg-socks5-301&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
+socks5://;; communications error to 208.67.222.222#53: timed out:1080?title=us-chi-wg-socks5-301&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.1.88:1080?title=us-chi-wg-socks5-302&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.1.89:1080?title=us-chi-wg-socks5-303&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
 socks5://10.124.1.90:1080?title=us-chi-wg-socks5-304&cc=US&city=Chicago%2C+IL&active=true&proxyDNS=true
