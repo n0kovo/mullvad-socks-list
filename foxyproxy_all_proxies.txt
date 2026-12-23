@@ -173,7 +173,7 @@ socks5://10.124.1.62:1080?title=gb-lon-wg-socks5-008&cc=GB&city=London&active=tr
 socks5://10.124.1.186:1080?title=gb-lon-wg-socks5-101&cc=GB&city=London&active=true&proxyDNS=true
 socks5://10.124.1.187:1080?title=gb-lon-wg-socks5-102&cc=GB&city=London&active=true&proxyDNS=true
 socks5://10.124.1.188:1080?title=gb-lon-wg-socks5-103&cc=GB&city=London&active=true&proxyDNS=true
-socks5://10.124.1.85:1080?title=gb-lon-wg-socks5-305&cc=GB&city=London&active=true&proxyDNS=true
+socks5://;; communications error to 8.8.8.8#53: timed out:1080?title=gb-lon-wg-socks5-305&cc=GB&city=London&active=true&proxyDNS=true
 socks5://10.124.1.86:1080?title=gb-lon-wg-socks5-306&cc=GB&city=London&active=true&proxyDNS=true
 socks5://10.124.1.117:1080?title=gb-lon-wg-socks5-308&cc=GB&city=London&active=true&proxyDNS=true
 socks5://10.124.0.31:1080?title=gb-mnc-wg-socks5-001&cc=GB&city=Manchester&active=true&proxyDNS=true
