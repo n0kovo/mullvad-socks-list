@@ -24,7 +24,7 @@ socks5://10.124.0.36:1080?title=au-syd-wg-socks5-001&cc=AU&city=Sydney&active=tr
 socks5://10.124.0.37:1080?title=au-syd-wg-socks5-002&cc=AU&city=Sydney&active=true&proxyDNS=true
 socks5://10.124.0.42:1080?title=au-syd-wg-socks5-003&cc=AU&city=Sydney&active=true&proxyDNS=true
 socks5://10.124.0.214:1080?title=au-syd-wg-socks5-101&cc=AU&city=Sydney&active=true&proxyDNS=true
-socks5://;; communications error to 1.1.1.1#53: timed out:1080?title=au-syd-wg-socks5-102&cc=AU&city=Sydney&active=true&proxyDNS=true
+socks5://10.124.0.215:1080?title=au-syd-wg-socks5-102&cc=AU&city=Sydney&active=true&proxyDNS=true
 socks5://10.124.0.141:1080?title=au-syd-wg-socks5-103&cc=AU&city=Sydney&active=true&proxyDNS=true
 socks5://10.124.0.211:1080?title=au-syd-wg-socks5-104&cc=AU&city=Sydney&active=true&proxyDNS=true
 socks5://10.124.2.70:1080?title=au-syd-wg-socks5-301&cc=AU&city=Sydney&active=true&proxyDNS=true
