@@ -486,7 +486,7 @@ socks5://10.124.1.227:1080?title=us-sea-wg-socks5-003&cc=US&city=Seattle%2C+WA&a
 socks5://10.124.1.100:1080?title=us-sea-wg-socks5-401&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
 socks5://10.124.1.101:1080?title=us-sea-wg-socks5-402&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
 socks5://10.124.1.102:1080?title=us-sea-wg-socks5-403&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
-socks5://10.124.1.103:1080?title=us-sea-wg-socks5-404&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
+socks5://;; communications error to 8.8.8.8#53: timed out:1080?title=us-sea-wg-socks5-404&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
 socks5://10.124.1.104:1080?title=us-sea-wg-socks5-405&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
 socks5://10.124.1.105:1080?title=us-sea-wg-socks5-406&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
 socks5://10.124.1.106:1080?title=us-sea-wg-socks5-407&cc=US&city=Seattle%2C+WA&active=true&proxyDNS=true
