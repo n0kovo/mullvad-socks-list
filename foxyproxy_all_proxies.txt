@@ -435,11 +435,6 @@ socks5://10.124.0.134:1080?title=us-nyc-wg-socks5-003&cc=US&city=New+York%2C+NY&
 socks5://10.124.1.190:1080?title=us-nyc-wg-socks5-301&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.1.191:1080?title=us-nyc-wg-socks5-302&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.1.192:1080?title=us-nyc-wg-socks5-303&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
-socks5://10.124.0.72:1080?title=us-nyc-wg-socks5-501&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
-socks5://10.124.0.75:1080?title=us-nyc-wg-socks5-502&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
-socks5://10.124.0.87:1080?title=us-nyc-wg-socks5-504&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
-socks5://10.124.0.90:1080?title=us-nyc-wg-socks5-505&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
-socks5://10.124.0.213:1080?title=us-nyc-wg-socks5-506&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.0.187:1080?title=us-nyc-wg-socks5-602&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.1.45:1080?title=us-nyc-wg-socks5-603&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
 socks5://10.124.1.46:1080?title=us-nyc-wg-socks5-604&cc=US&city=New+York%2C+NY&active=true&proxyDNS=true
